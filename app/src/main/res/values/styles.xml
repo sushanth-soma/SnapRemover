@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SnapRemover" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/sr_bg</item>
+        <item name="android:navigationBarColor">@color/sr_bg</item>
+        <item name="android:windowBackground">@color/sr_bg</item>
+        <item name="colorPrimary">@color/sr_yellow</item>
+        <item name="colorAccent">@color/sr_yellow</item>
+    </style>
+</resources>

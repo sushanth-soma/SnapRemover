@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sr_bg">#0E1015</color>
+    <color name="sr_surface">#181C24</color>
+    <color name="sr_surface_elevated">#222834</color>
+    <color name="sr_border">#2E3545</color>
+    <color name="sr_yellow">#FFFC00</color>
+    <color name="sr_yellow_dark">#E0DC00</color>
+    <color name="sr_text_primary">#F5F7FA</color>
+    <color name="sr_text_secondary">#9AA4B8</color>
+    <color name="sr_text_on_yellow">#0E1015</color>
+    <color name="sr_green">#2ECC71</color>
+    <color name="sr_red">#FF4D4F</color>
+    <color name="sr_amber">#FFA940</color>
+</resources>

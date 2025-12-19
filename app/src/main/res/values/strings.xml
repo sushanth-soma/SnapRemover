@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SnapRemover</string>
+    <string name="accessibility_service_label">SnapRemover Automation</string>
+    <string name="accessibility_service_description">Reads Snapchat UI controls and performs taps/scrolls on your behalf to delete Memories in batches of 100 and unfollow or remove friends from your Profile list.</string>
+</resources>
